@@ -1,5 +1,8 @@
 ## Proposal
 
+We propose to produce an interactive visualization of airplane crashes on a world map. 
+It would be possible to filter crashes by year, operator or number of deaths. Crashes would be shown as circles, with various diameters according to the number of fatalities, and different colors for the operaor. 
+
 
 ## Dataset
 
