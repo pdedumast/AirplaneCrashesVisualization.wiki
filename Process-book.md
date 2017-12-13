@@ -18,20 +18,28 @@ Starting from there, we created our GitHub repository with a basic skeleton of t
 ### Week 2 
 07/11 - 13/11
 
-During the second week, we agreed on the expected result of our visualization. The idea is to have a map showing all the airplane crashes from 1908 to 2009 as circles on a map, the radius of the circle represent the fatality. For the visualization to be interactive, the user will be able to zoom and drag on the map, a click on any crashes on the map will show a tooltip with some more information. Below the map, we plan on drawing a timeline of all the airplane crashes over time. The timeline will be brushable to allow the user to display on the map only the crashes on the selected time period. 
+During the second week, we agreed on the expected result of our visualization, by drawing a first sketch of what we expect. The idea is to have a map showing all the airplane crashes from 1908 to 2009 as circles on a map, with a radius proportional to the number of death in this specific crash. For the visualization to be interactive, the user will be able to zoom and drag the map, a click on any crashes on the map would show a tooltip with more informations. 
+Below the map, we plan on drawing a timeline of all the airplane crashes over time. The timeline would be brushable, allowing the user to display on the map only the crashes of the selected time period. 
+
 We also started to preprocess the data using python and a jupiter notebook.
 
+* Clean data using python to have location of each crash (google maps request)
 
-* Organisation of our work 
-* Clean data to have location of each crash (google maps request)
-* Display dots on map
 
 ### Week 3 
 14/11 - 20/11
+On week 3, we started to work on the visualization itself. 
+Using a TopoJson, we displayed a world map, and added dots for crashes on it. Beside this, we defined scales and draw the axis of the timeline.
 
-** Semaine du proposal ?? **
-On week 3, we started to work on the visualization itself. We first had to find a topojson file of the world for our map, define the scales and draw the axis for the timeline. 
-Our first visualization was using svg elements a map with circles and a timeline of the number of crashes per year. One can see details of the each crashes on a tooltip, zoom in and zoom out on the map, also drag and reset to default view. The result is eactly what we wanted to implement but the performance not good at all. The visualization lags, there is a delay between the actions on the map and the result. We will need to find a solution to this on the coming week. 
+This first visualization was using SVG elements a map with circles and a timeline of the number of crashes per year. 
+
+The first interaction possible with this visualization are: 
+* See additional informations about crashes within tooltips on the map
+* Zoom-in/out on the map
+* Drag the map and reset it to its default view
+
+The results are exactly what we wanted to implement but the performance is not good at all. The visualization lags, when we interact with it: there is a delay between the actions on the map and the update of the view. 
+We will need to find a solution to this on the coming week. 
 
 
 
