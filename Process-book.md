@@ -57,10 +57,10 @@ Issue :
 ### Week 6
 05/12 - 11/12
 
-Add extra features we didn’t thought of previously :
-* Filter by company or cause of the crash
-* Add a panel company where you can find more info on the company. Statistical data … or a bar chart cause of crashes with the same color than on the map ? 
+Added tooltip when click on any crash on the map. Picking 
 
 
 ### Week 7
 12/12 - 18/12
+Focus on the story telling. We added some information about airplane history to the visualization, explain the increase of the number of airplaine crashes some years ( war ...)
+Tweaked the design
