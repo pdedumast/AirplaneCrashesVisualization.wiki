@@ -23,7 +23,7 @@ Below the map, we plan on drawing a timeline of all the airplane crashes over ti
 
 We also started to preprocess the data using python and a jupiter notebook.
 
-* Clean data using python to have location of each crash (google maps request)
+* TODO: Clean data using python to have location of each crash (google maps request)
 
 
 ### Week 3 
@@ -46,8 +46,9 @@ We will need to find a solution to this on the coming week.
 ### Week 4 
 21/11 - 27/11
 
-In order to improve the performance of our visualization, we decided to replace the svg element defined for the map by a canvas. We also refactored the code to be more easily readable using classes.
+In order to improve the performance of our visualization, we decided to replace the SVG elements defined for the map by a canvas. We also refactored the code to be more easily readable using classes.
 
+In the mean time, we've been working on the graph which uses the timeline. This graph shows the number of crashes over time. The idea we to display as many dots as crshes in a year in the graph. After struggling with the display, it turned out that the dots are not differentiable in the actual graph, and actually look as if they were a unique bar. We keep it like this until we find a solution
 
 
 ### Week 5
