@@ -1,21 +1,18 @@
 ## Content 
 
-In this process book, we will show our progress throughout the realization of this project, week by week. For each of them, you will find our advancement on data processing, design, implementation and choices for the future. 
+In this process book, we will show our progress throughout the realization of this project, week by week. For each of them, you will find our advancement on data preprocessing, design, implementation and choices for the future. 
 
 
 
 ### Week 1 
 31/10 - 06/11
 
-The first week of work in this project was dedicated to the composition of a group of 2 or 3 students and agree on the subject of our visualization. Our team is composed of 3 exchange students, we all are from the same home University and we have known each other before.
-Looking at the datasets available online helped us to pick a subject. We did not want to combine ADA and data visualization because we were afraid that the deadlines might be not compatible. 
+The first week of work in this project was dedicated to the composition of a group of 3 students and to agree on the subject of our visualization. Our team is composed of 3 exchange students, we all are from the same home University and we have known each other before.
+We did not want to combine the ADA project (CS-401 @EPFL) and the Data Visualization because we were afraid that the deadlines might be not compatible. 
 
+Looking at the available datasets online helped us to pick a subject. We found on Kaggle a dataset on listing airplane crashes between 1908 and 2009. It caught our attention as the idea of developing a visualization using a map was interesting for us. 
 
-* Choice dataset 
-* First visual sketch of what we wanna display
-* Creation of this github repo
-* Get resources (topojson, dataset)
-
+Starting from there, we created our GitHub repository with a basic skeleton of the project, and then got the useful resources, such as the dataset and data for the map.
 
 
 ### Week 2 
