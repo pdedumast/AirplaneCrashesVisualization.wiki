@@ -68,5 +68,13 @@ Added tooltip when click on any crash on the map. Picking
 
 ### Week 7
 12/12 - 18/12
-Focus on the story telling. We added some information about airplane history to the visualization, explain the increase of the number of airplaine crashes some years ( war ...)
-Tweaked the design
+
+After attending the lecture on story telling, it is clear that we need to add something to our project, to make it valuable and tell a story to the user. This was one of the focus of this week.
+
+First thing to do is to find relevant information to be displayed. At this point, as the possible interaction are mainly linked to the timeline, we chose to add information about it. It is true that by selecting a time range on the graph, we can see where were concentrated the crashes in this period, and that could be explained by historical events (e.g. between 1914 and 1918, crashes are concentrated in Europe, around Germany). 
+
+Thus, we chose to add events on the timeline, mostly historical, that could explain the increase of the number of airplaine crashes some years, but also their locations.
+
+
+
+* Tweaked the design
