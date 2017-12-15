@@ -75,6 +75,7 @@ After attending the lecture on story telling on December 6th, it is clear that w
 
 
 * Telling a story
+
 The first thing to do is to find relevant informations to be displayed. At this point, as the possible interaction are mainly linked to the timeline, we chose to add information on it. It is true that by selecting a time range on the graph, we can see where were concentrated the crashes in this period, and that could be explained by historical events (e.g. between 1914 and 1918, crashes are concentrated in Europe, around Germany). 
 
 Thus, we chose to add events on the timeline, mostly historical, as this could explain the increase of the number of airplaine crashes some years, but also their locations.
