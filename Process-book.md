@@ -21,9 +21,10 @@ Starting from there, we created our GitHub repository with a basic skeleton of t
 During the second week, we agreed on the expected result of our visualization, by drawing a first sketch of what we expect. The idea is to have a map showing all the airplane crashes from 1908 to 2009 as circles on a map, with a radius proportional to the number of death in this specific crash. For the visualization to be interactive, the user will be able to zoom and drag the map, a click on any crashes on the map would show a tooltip with more informations. 
 Below the map, we plan on drawing a timeline of all the airplane crashes over time. The timeline would be brushable, allowing the user to display on the map only the crashes of the selected time period. 
 
-We also started to preprocess the data using python and a jupiter notebook.
+* Preprocessing
+We also started to preprocess the data using a python Jupyter notebook. Indeed, the data stored in our dataset are not necessarily handable to realize the visualization, and the use of python is more appropriate to do this step. 
 
-* TODO: Clean data using python to have location of each crash (google maps request)
+TODO: Clean data to have location of each crash (google maps request)
 
 
 ### Week 3 
@@ -59,6 +60,7 @@ Issue :
 * color by company not a good idea -> more than 10 colors.  color by cause ? 
 * overlap of crashes 
 
+* working on tag preprocessing
 
 ### Week 6
 05/12 - 11/12
