@@ -22,6 +22,7 @@ During the second week, we agreed on the expected result of our visualization, b
 Below the map, we plan on drawing a timeline of all the airplane crashes over time. The timeline would be brushable, allowing the user to display on the map only the crashes of the selected time period. 
 
 * Location preprocessing
+
 We also started to preprocess the data using a python Jupyter notebook. Indeed, the data stored in our dataset are not necessarily handable to realize the visualization, and the use of python is more appropriate to do this step. In order to display the crashes on a map, we need to get the longitude and the latitude. Unfortunately, the dataset just gives us a short description of the crashes locations (e.g Off North Sea). We firstly use the [google map API](https://developers.google.com/maps/documentation/javascript/examples/map-geolocation) but we were limited by the number of requests, so we finally use a [python module](https://github.com/DenisCarriere/geocoder). We observed some errors in the result but we decided to not spend too much time on this task and focus on the visualization. 
 
 ### Week 3 
@@ -65,6 +66,7 @@ Issue :
 Added tooltip when clicking on any crash on the map. Picking 
 
 * Tags preprocessing
+
 In order to display the crashes causes, we tried to categorize the crashes based on their summaries. Inspired by [this project](https://www.kaggle.com/junzis/causes-of-aircraft-crash) found on Kaggle, we added some tags for some crashes. 
 
 ### Week 7
