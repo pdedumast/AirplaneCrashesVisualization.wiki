@@ -82,3 +82,6 @@ The first thing to do is to find relevant information to be displayed. At this p
 Thus, we chose to add events on the timeline, mostly historical, as this could explain the increase in the number of airplanes crashes some years, but also their locations.
 
 * Tweaked the design
+
+
+TODO: tablet friendly
