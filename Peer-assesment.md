@@ -1,4 +1,4 @@
-#### Thibaut's point of view 
+#### Thibaut
 
 * Preparation – were they prepared during team meetings?
 Yes
@@ -14,7 +14,7 @@ Yes
 * Flexibility – were they flexible when disagreements occurred?
 Yes
 
-#### Priscille's point of view 
+#### Priscille
 
 * Preparation – were they prepared during team meetings?
 Yes
@@ -30,7 +30,7 @@ Yes
 * Flexibility – were they flexible when disagreements occurred?
 Yes
 
-#### Mathilde's point of view 
+#### Mathilde
 
 * Preparation – were they prepared during team meetings?
 Yes
