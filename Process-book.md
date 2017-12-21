@@ -10,7 +10,7 @@ In this process book, we will show our progress throughout the realization of th
 The first week of work in this project was dedicated to the composition of a group of 3 students and to agree on the subject of our visualization. Our team is composed of 3 exchange students, we all are from the same home University and we have known each other before.
 We did not want to combine the ADA project (CS-401 @EPFL) and the Data Visualization because we were afraid that the deadlines might be not compatible. 
 
-Looking at the available datasets online helped us to pick a subject. We found on Kaggle a dataset on listing airplane crashes between 1908 and 2009. It caught our attention as the idea of developing a visualization using a map was interesting for us. 
+Looking at the available datasets online helped us picking a subject. We found on Kaggle a dataset listing airplane crashes between 1908 and 2009. It caught our attention as the idea of developing a visualization using a map was interesting for us. 
 
 Starting from there, we created our GitHub repository with a basic skeleton of the project, and then got the useful resources, such as the dataset and data for the map.
 
@@ -18,12 +18,16 @@ Starting from there, we created our GitHub repository with a basic skeleton of t
 ### Week 2 
 07/11 - 13/11
 
-During the second week, we agreed on the expected result of our visualization, by drawing a first sketch of what we expect. The idea is to have a map showing all the airplane crashes from 1908 to 2009 as circles on a map, with a radius proportional to the number of death in this specific crash. For the visualization to be interactive, the user will be able to zoom and drag the map, a click on any crashes on the map would show a tooltip with more information. 
+* Getting a clear idea of the proposal
+
+During the second week, we agreed on the expected result of our visualization, by drawing a first sketch of what we expected. The idea is to have a map showing all the airplane crashes from 1908 to 2009 as circles on a map, with a radius proportional to the number of death in each specific crash. For the visualization to be interactive, the user will be able to zoom and drag the map, a click on any crashes on the map would show a tooltip with more information. 
 Below the map, we plan on drawing a timeline of all the airplane crashes over time. The timeline would be brushable, allowing the user to display on the map only the crashes of the selected time period. 
 
 * Location preprocessing
 
-We also started to preprocess the data using a python Jupyter notebook. Indeed, the data stored in our dataset are not necessarily handable to realize the visualization, and the use of python is more appropriate to do this step. In order to display the crashes on a map, we need to get the longitude and the latitude. Unfortunately, the dataset just gives us a short description of the crashes locations (e.g Off North Sea). We firstly use the [google map API](https://developers.google.com/maps/documentation/javascript/examples/map-geolocation) but we were limited by the number of requests, so we finally use a [python module](https://github.com/DenisCarriere/geocoder). We observed some errors in the result but we decided to not spend too much time on this task and focus on the visualization. 
+We also started to preprocess the data using a python Jupyter notebook. Indeed, the data stored in our dataset are not necessarily handable to realize the visualization, and the use of Python is more appropriate than JavaScript to do this step. In order to display the crashes on a map, we need to get the longitude and the latitude of each of them. Unfortunately, the dataset just gives us a short description of the crashe locations (e.g. Off North Sea). 
+We firstly uses [this Google Map API](https://developers.google.com/maps/documentation/javascript/examples/map-geolocation) but it was limited by the number of requests.Thus, we finally chose to use `Python Geocoder` (see [here](https://github.com/DenisCarriere/geocoder)), a python module to parse location from different geocoding provider. 
+We noticed few errors in the results but we decided not to spend too much time on this task and focus on the visualization. 
 
 ### Week 3 
 14/11 - 20/11
