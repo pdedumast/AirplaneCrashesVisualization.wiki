@@ -7,7 +7,8 @@ The team is composed of :
 * Priscille Guerrier de Dumast
 * Mathilde Mareite
 
-In this wiki: 
+
+Wiki content:
 * [Project overview](https://github.com/pdedumast/AirplaneCrashesVisualization/wiki/Project-overview)
 * [Process book](https://github.com/pdedumast/AirplaneCrashesVisualization/wiki/Process-book)
 * [Peer assessment](https://github.com/pdedumast/AirplaneCrashesVisualization/wiki/Peer-assessment)
