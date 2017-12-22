@@ -37,7 +37,7 @@ Yes
 
 * Contribution – did they contribute productively to the team discussion and
 work?
-Yes
+Yes, high investment! 
 
 * Respect for others’ ideas – did they encourage others to contribute their
 ideas?
