@@ -51,7 +51,7 @@ We will need to find a solution to this on the coming week.
 
 In order to improve the performance of our visualization, we decided to replace the SVG elements defined for the map by a canvas. We also refactored the code to be more easily readable using classes.
 
-In the meantime, we've been working on the graph which uses the timeline. This graph shows the number of crashes over time. The idea we to display as many dots as crashes in a year in the graph. After struggling with the display, it turned out that the dots are not differentiable in the actual graph, and actually look as if they were a unique bar. We keep it like this until we find a solution
+In the meantime, we've been working on the graph which uses the timeline. This graph shows the number of crashes over time. The idea was to display as many dots as crashes in a year in the graph. After struggling with the display, it turned out that the dots are not differentiable in the actual graph, and actually look as if they were a unique bar. We keep it like this until we find a solution.
 
 
 ### Week 5
@@ -59,19 +59,20 @@ In the meantime, we've been working on the graph which uses the timeline. This g
 
 This week, we focused our effort on the design of the visualization. We choose the background color for the webpage and the shape of the map, a font family from the Google font etc… We also fit the visualisation to the/any screen size. 
 Issue : 
-* color by company is not a good idea -> more than 10 colors.  color by cause? 
-* overlap of crashes 
+* color by company is not a good idea, as there are more than 10 operators.  
+* overlap of crashes on the map
 
-* working on tag preprocessing
+To answer this first issue, we thought about grouping the crashes by cause. Indeed, a description of the crash is available. From this description, we could determine the reason of the accident.
 
 ### Week 6
 05/12 - 11/12
 
-Added tooltip when clicking on any crash on the map. Picking 
+Added tooltip when clicking on any crash on the map. 
 
 * Tags preprocessing
 
-In order to display the crashes causes, we tried to categorize the crashes based on their summaries. Inspired by [this project](https://www.kaggle.com/junzis/causes-of-aircraft-crash) found on Kaggle, we added some tags for some crashes. 
+In order to display the crashes causes, we tried to categorize the crashes based on their summaries. Inspired by [this project](https://www.kaggle.com/junzis/causes-of-aircraft-crash) found on Kaggle, we added tags for each crashes. 
+With this new information, we will be able to filter the crashes.
 
 ### Week 7
 12/12 - 18/12
@@ -87,5 +88,5 @@ Thus, we chose to add events on the timeline, mostly historical, as this could e
 
 * Tweaked the design
 
-
-TODO: tablet friendly
+We reorganized the elements of the visualization (e.g. graph on the right handside of the map), and worked on the website design.
+Last but not least, we worked on have a responsive website.
